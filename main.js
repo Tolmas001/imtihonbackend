@@ -161,15 +161,216 @@ const dashboardData = {
   ],
   footerText: 'Your Site Name'
 }
+const signindata = {
+  projectName: "Admin Dashboard",
+  userName: "Baron", 
+  loginForm: {
+    emailPlaceholder: "name@example.com",
+    passwordPlaceholder: "Password",
+    rememberLabel: "Remember Me",
+    forgotPasswordLink: "/forgot-password",
+    submitText: "Sign In",
+    signupText: "Sign Up",
+    signupLink: "/signup"
+  }
+};
+const signupdata = {
+  projectName: "Admin Dashboard",
+  userName: "Baron",
+  signupForm: {
+    usernamePlaceholder: "baron",
+    emailPlaceholder: "name@example.com",
+    passwordPlaceholder: "Password",
+    rememberLabel: "Remember Me",
+    forgotPasswordLink: "/forgot-password",
+    submitText: "Sign Up",
+    signinText: "Sign In",
+    signinLink: "/signin"
+  }
+};
+const tabledata = {
+  site: {
+    title: "Dashboard"
+  },
+
+  user: {
+    name: "Baron",
+    role: "Admin",
+    avatar: "img/user.jpg"
+  },
+
+  nav: [
+    { name: "Dashboard", icon: "fa-tachometer-alt", url: "/dashboard", active: true },
+    { name: "Widgets", icon: "fa-th", url: "/widget", active: false },
+    { name: "Tables", icon: "fa-table", url: "/table", active: false },
+    { name: "Charts", icon: "fa-chart-bar", url: "/chart", active: false },
+    {
+      name: "Pages",
+      icon: "far fa-file-alt",
+      dropdown: true,
+      items: [
+        { name: "Sign In", url: "/signin" },
+        { name: "Sign Up", url: "/signup" },
+        { name: "404 Error", url: "/404" },
+        { name: "Blank Page", url: "/blank" }
+      ]
+    }
+  ],
+
+  tables: [
+    {
+      title: "Basic Table",
+      type: "table",
+      striped: false,
+      hover: false,
+      dark: false,
+      bordered: false,
+      borderless: false,
+      responsive: false,
+      rows: [
+        { firstName: "Baron", lastName: "Doe", email: "baron@email.com", country: "USA", zip: "123", status: "Member" },
+        { firstName: "Mark", lastName: "Otto", email: "mark@email.com", country: "UK", zip: "456", status: "Member" },
+        { firstName: "Jacob", lastName: "Thornton", email: "jacob@email.com", country: "AU", zip: "789", status: "Member" }
+      ]
+    },
+    {
+      title: "Accented Table",
+      type: "table",
+      striped: true,
+      hover: false,
+      dark: false,
+      bordered: false,
+      borderless: false,
+      responsive: false,
+      rows: [
+        { firstName: "Baron", lastName: "Doe", email: "baron@email.com" },
+        { firstName: "Mark", lastName: "Otto", email: "mark@email.com" },
+        { firstName: "Jacob", lastName: "Thornton", email: "jacob@email.com" }
+      ]
+    },
+    {
+      title: "Hoverable Table",
+      type: "table",
+      striped: false,
+      hover: true,
+      dark: false,
+      bordered: false,
+      borderless: false,
+      responsive: false,
+      rows: [
+        { firstName: "Baron", lastName: "Doe", email: "baron@email.com" },
+        { firstName: "Mark", lastName: "Otto", email: "mark@email.com" },
+        { firstName: "Jacob", lastName: "Thornton", email: "jacob@email.com" }
+      ]
+    },
+    {
+      title: "Color Table",
+      type: "table",
+      dark: true,
+      rows: [
+        { firstName: "Baron", lastName: "Doe", email: "baron@email.com" },
+        { firstName: "Mark", lastName: "Otto", email: "mark@email.com" },
+        { firstName: "Jacob", lastName: "Thornton", email: "jacob@email.com" }
+      ]
+    },
+    {
+      title: "Bordered Table",
+      type: "table",
+      bordered: true,
+      rows: [
+        { firstName: "Baron", lastName: "Doe", email: "baron@email.com" },
+        { firstName: "Mark", lastName: "Otto", email: "mark@email.com" },
+        { firstName: "Jacob", lastName: "Thornton", email: "jacob@email.com" }
+      ]
+    },
+    {
+      title: "Table Without Border",
+      type: "table",
+      borderless: true,
+      rows: [
+        { firstName: "Baron", lastName: "Doe", email: "baron@email.com" },
+        { firstName: "Mark", lastName: "Otto", email: "mark@email.com" },
+        { firstName: "Jacob", lastName: "Thornton", email: "jacob@email.com" }
+      ]
+    },
+    {
+      title: "Responsive Table",
+      type: "table",
+      responsive: true,
+      rows: [
+        { firstName: "Baron", lastName: "Doe", email: "baron@email.com", country: "USA", zip: "123", status: "Member" },
+        { firstName: "Mark", lastName: "Otto", email: "mark@email.com", country: "UK", zip: "456", status: "Member" },
+        { firstName: "Jacob", lastName: "Thornton", email: "jacob@email.com", country: "AU", zip: "789", status: "Member" }
+      ]
+    }
+  ]
+}
+
+const widgetdata = {
+  site: {
+    title: "Dashboard"
+  },
+
+  user: {
+    name: "Baron",
+    role: "Admin",
+    avatar: "img/user.jpg"
+  },
+
+  nav: [
+    { name: "Dashboard", icon: "fa-tachometer-alt", url: "/dashboard", active: false },
+    { name: "Widgets", icon: "fa-th", url: "/widget", active: true },
+    { name: "Tables", icon: "fa-table", url: "/table", active: false },
+    { name: "Charts", icon: "fa-chart-bar", url: "/chart", active: false },
+    {
+      name: "Pages",
+      icon: "far fa-file-alt",
+      dropdown: true,
+      items: [
+        { name: "Sign In", url: "/signin" },
+        { name: "Sign Up", url: "/signup" },
+        { name: "404 Error", url: "/404" },
+        { name: "Blank Page", url: "/blank" }
+      ]
+    }
+  ],
+
+  widgets: {
+    messages: [
+      { name: "Baron", avatar: "img/user.jpg", message: "Short message goes here...", time: "15 minutes ago" },
+      { name: "Baron", avatar: "img/user.jpg", message: "Short message goes here...", time: "15 minutes ago" },
+      { name: "Baron", avatar: "img/user.jpg", message: "Short message goes here...", time: "15 minutes ago" },
+      { name: "Baron", avatar: "img/user.jpg", message: "Short message goes here...", time: "15 minutes ago" }
+    ],
+    todo: [
+      { task: "Short task goes here...", done: false },
+      { task: "Short task goes here...", done: false },
+      { task: "Short task goes here...", done: true },
+      { task: "Short task goes here...", done: false },
+      { task: "Short task goes here...", done: false }
+    ],
+    testimonial: [
+      { name: "Client Name", profession: "Profession", avatar: "img/testimonial-1.jpg", text: "Dolor et eos labore, stet justo sed est sed..." },
+      { name: "Client Name", profession: "Profession", avatar: "img/testimonial-2.jpg", text: "Dolor et eos labore, stet justo sed est sed..." }
+    ],
+    calendar: {} // calendar uchun ID bilan ishlash mumkin
+  }
+}
+
+
+
+
 
 //  PAGES
 app.get("/signin", async (req, res) => {
-  const html = await fs.readFile("./signin.html", "utf8");
+  const view = await fs.readFile("./signin.html", "utf8");
+  const html = ejs.render(view, { table: signindata });
   res.send(html);
 });
 
 app.get("/signup", async (req, res) => {
-  const html = await fs.readFile("./signup.html", "utf8");
+  const view = await fs.readFile("./signup.html", "utf8");
+  const html = ejs.render(view, { table: signupdata });
   res.send(html);
 });
 
@@ -193,12 +394,14 @@ app.get("/blank", async (req, res) => {
 });
 
 app.get("/widget", async (req, res) => {
-  const html = await fs.readFile("./widget.html", "utf8");
+  const view = await fs.readFile("./widget.html", "utf8");
+  const html = ejs.render(view, { table: widgetdata });
   res.send(html);
 });
 
 app.get("/table", async (req, res) => {
   const view = await fs.readFile("./table.html", "utf8");
+  const html = ejs.render(view, { table: tabledata });
   res.send(html);
 });
 
