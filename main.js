@@ -7,7 +7,7 @@ const PORT = 3000;
 
 //  STATIC
 app.use("/img", express.static("img"));
-app.use("/public", express.static("public"));
+app.use(express.static('public'));
 
 // DATA
 const tableData = [
@@ -115,7 +115,7 @@ const chartData = {
   }
 };
 
-const dashboardData = {
+const table = {
   projectName: 'Admin Dashboard',
   userName: 'Baron',
   userAvatar: 'img/user.jpg',
@@ -258,9 +258,9 @@ const tabledata = {
       borderless: false,
       responsive: false,
       rows: [
-        { firstName: "Baron", lastName: "Doe", email: "baron@email.com" },
-        { firstName: "Mark", lastName: "Otto", email: "mark@email.com" },
-        { firstName: "Jacob", lastName: "Thornton", email: "jacob@email.com" }
+        { firstName: "jamshiddin", lastName: "bobojonov", email: "jamshiddin@email.com" },
+        { firstName: "tolmas ", lastName: "orinov", email: "tolmas@email.com" },
+        { firstName: "sardor", lastName: "fathullayev", email: "sardor@email.com" }
       ]
     },
     {
@@ -363,54 +363,53 @@ const widgetdata = {
 
 //  PAGES
 app.get("/signin", async (req, res) => {
-  const view = await fs.readFile("./signin.html", "utf8");
+  const view = await fs.readFile("./public/view/signin.html", "utf8");
   const html = ejs.render(view, { table: signindata });
   res.send(html);
 });
 
 app.get("/signup", async (req, res) => {
-  const view = await fs.readFile("./signup.html", "utf8");
+  const view = await fs.readFile("./public/view/signup.html", "utf8");
   const html = ejs.render(view, { table: signupdata });
   res.send(html);
 });
 
-app.get("/404", async (req, res) => {
-  const view = await fs.readFile("./404.html", "utf8");
-  const html = ejs.render(view, { table: tableData });
+app.get("/404.html", async (req, res) => {
+  const view = await fs.readFile("./public/view/404.html", "utf8");
+  const html = ejs.render(view, {tableData });
   res.send(html);
 
 });
 
-app.get("/chart", async (req, res) => {
-  const view = await fs.readFile("./chart.html", "utf8");
+app.get("/chart.html", async (req, res) => {
+  const view = await fs.readFile("./public/view/chart.html", "utf8");
   const html = ejs.render(view, { table: chartData });
   res.send(html);
 });
 
-app.get("/blank", async (req, res) => {
-  const view = await fs.readFile("./blank.html", "utf8");
+app.get("/blank.html", async (req, res) => {
+  const view = await fs.readFile("./public/view/blank.html", "utf8");
   const html = ejs.render(view, { table: siteData });
   res.send(html);
 });
 
-app.get("/widget", async (req, res) => {
-  const view = await fs.readFile("./widget.html", "utf8");
+app.get("/widget.html", async (req, res) => {
+  const view = await fs.readFile("./public/view/widget.html", "utf8");
   const html = ejs.render(view, { table: widgetdata });
   res.send(html);
 });
 
-app.get("/table", async (req, res) => {
-  const view = await fs.readFile("./table.html", "utf8");
+app.get("/table.html", async (req, res) => {
+  const view = await fs.readFile("./public/view/table.html", "utf8");
   const html = ejs.render(view, { table: tabledata });
   res.send(html);
 });
 
 app.get("/index", async (req, res) => {
-  const view = await fs.readFile("./index.html", "utf8");
+  const view = await fs.readFile("./public/view/index.html", "utf8");
   const html = ejs.render(view, {
-    projectName: "My Project",
-    userName: "Tolmasbek",
-    table: dashboardData,
+    
+    table: table,
   });
   res.send(html);
 });

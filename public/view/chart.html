@@ -1,5 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
+<%
+  const projectName = table.projectName;
+  const user = table.user;
+  const sidebar = table.sidebar;
+  const charts = table.charts;
+  const footer = table.footer;
+%>
 <head>
   <meta charset="utf-8">
   <title><%= projectName %></title>
@@ -16,12 +23,12 @@
   <!-- Icons & Libraries -->
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet" />
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet" />
-  <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet" />
-  <link href="lib/tempusdominus/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
+  <link href="/lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet" />
+  <link href="/lib/tempusdominus/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
 
   <!-- Custom CSS -->
-  <link href="public/css/bootstrap.min.css" rel="stylesheet" />
-  <link href="public/css/style.css" rel="stylesheet" />
+  <link href="/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="/css/style.css" rel="stylesheet" />
 </head>
 <body>
   <div class="container-fluid position-relative d-flex p-0">
@@ -107,7 +114,7 @@
   <!-- JS Libraries -->
   <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="lib/chart/chart.min.js"></script>
-  <script src="js/main.js"></script>
+  <script src="/lib/chart/chart.min.js"></script>
+  <script src="/js/main.js"></script>
 </body>
 </html>

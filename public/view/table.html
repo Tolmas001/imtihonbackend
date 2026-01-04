@@ -1,5 +1,33 @@
 <!DOCTYPE html>
 <html lang="en">
+<% 
+  const site = table.site;
+  const user = table.user;
+  const nav = {
+    links: table.nav.filter(item => !item.dropdown),
+    pages: (table.nav.find(item => item.dropdown) || {}).items || []
+  };
+  const tables = table.tables.map(t => {
+    const firstRow = t.rows[0] || {};
+    const headers = Object.keys(firstRow);
+    const rows = t.rows.map(r => headers.map(h => r[h]));
+    return {
+      title: t.title,
+      responsive: !!t.responsive,
+      class: [
+        t.striped ? 'table-striped' : '',
+        t.hover ? 'table-hover' : '',
+        t.dark ? 'table-dark' : '',
+        t.bordered ? 'table-bordered' : '',
+        t.borderless ? 'table-borderless' : ''
+      ].filter(Boolean).join(' '),
+      colClass: 'col-12',
+      headers,
+      rows
+    };
+  });
+  const dropdowns = [];
+%>
 <head>
   <meta charset="utf-8">
   <title><%= site.title %></title>
